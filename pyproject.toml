@@ -12,9 +12,7 @@ license = "AGPL-3.0-or-later AND CC-BY-4.0"
 license-files = ["LICENSE", "LICENSE-DATA"]
 authors = [
     {name = "Matteo Pilz"},
-    {name = "Jonas Scheid"},
-    {name = "Oliver Kohlbacher"},
-    {name = "Juliane Walz"}
+    {name = "Jonas Scheid"}
 ]
 keywords = ["immunopeptidomics", "HLA", "typing", "peptides", "machine learning", "bioinformatics"]
 classifiers = [

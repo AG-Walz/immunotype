@@ -12,7 +12,7 @@ ASCII_BANNER = """    _                                       __
                                             ╱____╱_╱           """
 
 # Authors information
-__authors__ = ["Matteo Pilz", "Jonas Scheid", "Oliver Kohlbacher", "Juliane Walz"]
+__authors__ = ["Matteo Pilz", "Jonas Scheid"]
 
 # Get package root directory
 PACKAGE_ROOT = Path(__file__).parent

@@ -130,8 +130,6 @@ sample_0	A	HLA-A*02:01	0.0000	0.1945	0.0584
 
 - Matteo Pilz
 - Jonas Scheid
-- Oliver Kohlbacher
-- Juliane Walz
 
 
 ## 📚 Citation
