@@ -5,6 +5,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Zenodo metadata file `.zenodo.json` for archived releases ([#25](https://github.com/AG-Walz/immunotype/pull/25))
+
 ## [1.0.6]
 
 ### Changed
