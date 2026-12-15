@@ -4,19 +4,70 @@
   "upload_type": "software",
   "license": "AGPL-3.0-or-later",
   "creators": [
-    {"name": "Pilz, Matteo", "affiliation": "University of Tübingen", "orcid": "0000-0002-7470-0806"},
-    {"name": "Scheid, Jonas", "affiliation": "University of Tübingen", "orcid": "0000-0002-5923-1343"},
-    {"name": "Bauer, Alina"},
-    {"name": "Lemke, Steffen", "orcid": "0009-0009-8121-082X"},
-    {"name": "Sachsenberg, Timo", "orcid": "0000-0002-2833-6070"},
-    {"name": "Bauer, Jens", "orcid": "0000-0003-3731-2385"},
-    {"name": "Nelde, Annika", "orcid": "0000-0001-8504-8481"},
-    {"name": "Stadelmaier, Josua", "orcid": "0009-0008-0937-1218"},
-    {"name": "Walter, Axel", "orcid": "0000-0001-9462-9712"},
-    {"name": "Rammensee, Hans-Georg", "orcid": "0000-0003-1614-2647"},
-    {"name": "Nahnsen, Sven", "orcid": "0000-0002-4375-0691"},
-    {"name": "Kohlbacher, Oliver", "orcid": "0000-0003-1739-4598"},
-    {"name": "Walz, Juliane Sarah", "orcid": "0000-0001-6404-7391"}
+    {
+      "name": "Pilz, Matteo",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0002-7470-0806"
+    },
+    {
+      "name": "Scheid, Jonas",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany; Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0002-5923-1343"
+    },
+    {
+      "name": "Bauer, Alina",
+      "affiliation": "Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany"
+    },
+    {
+      "name": "Lemke, Steffen",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany; Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Germany",
+      "orcid": "0009-0009-8121-082X"
+    },
+    {
+      "name": "Sachsenberg, Timo",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0002-2833-6070"
+    },
+    {
+      "name": "Bauer, Jens",
+      "affiliation": "Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), partner site Tübingen, Germany",
+      "orcid": "0000-0003-3731-2385"
+    },
+    {
+      "name": "Nelde, Annika",
+      "affiliation": "Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0001-8504-8481"
+    },
+    {
+      "name": "Stadelmaier, Josua",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany; Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Germany",
+      "orcid": "0009-0008-0937-1218"
+    },
+    {
+      "name": "Walter, Axel",
+      "affiliation": "Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0001-9462-9712"
+    },
+    {
+      "name": "Rammensee, Hans-Georg",
+      "affiliation": "Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), partner site Tübingen, Germany; Institute of Immunology, University of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0003-1614-2647"
+    },
+    {
+      "name": "Nahnsen, Sven",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany; Quantitative Biology Center (QBiC), University of Tübingen, Tübingen, Germany; M3 Research Center, University Hospital of Tübingen, Tübingen, Germany",
+      "orcid": "0000-0002-4375-0691"
+    },
+    {
+      "name": "Kohlbacher, Oliver",
+      "affiliation": "Department of Computer Science, University of Tübingen, Tübingen, Germany; Institute for Bioinformatics and Medical Informatics (IBMI), University of Tübingen, Tübingen, Germany; Institute for Translational Bioinformatics, University Hospital Tübingen, Tübingen, Germany; German Network for Bioinformatics Infrastructure (de.NBI), Jülich, Germany",
+      "orcid": "0000-0003-1739-4598"
+    },
+    {
+      "name": "Walz, Juliane Sarah",
+      "affiliation": "Department of Peptide-based Immunotherapy, Institute of Immunology, University and University Hospital Tübingen, Tübingen, Germany; Cluster of Excellence iFIT (EXC2180) “Image-Guided and Functionally Instructed Tumor Therapies”, University of Tübingen, Tübingen, Germany; German Cancer Consortium (DKTK) and German Cancer Research Center (DKFZ), partner site Tübingen, Germany; Clinical Collaboration Unit Translational Immunology, Department of Internal Medicine, University Hospital Tübingen, Tübingen, Germany",
+      "orcid": "0000-0001-6404-7391"
+    }
   ],
   "keywords": ["immunopeptidomics", "HLA", "typing", "peptides", "machine learning", "bioinformatics"],
   "related_identifiers": [
