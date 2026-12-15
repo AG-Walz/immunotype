@@ -154,7 +154,7 @@ If you use immunotype in your research, please cite our preprint:
 
 ## ⚖️ License
 
-Copyright (C) 2024-2026 AG-Walz
+Copyright (C) Department of Peptide-based Immunotherapy
 
 - **Code:** [GNU Affero General Public License v3.0 or later](LICENSE) (`AGPL-3.0-or-later`).
 - **Data and model weights** (`src/immunotype/data/`, `src/immunotype/weights/`, `src/immunotype/examples/`): [Creative Commons Attribution 4.0 International](LICENSE-DATA) (`CC-BY-4.0`).
