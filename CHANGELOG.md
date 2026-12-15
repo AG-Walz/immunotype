@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.0.6]
 
+### Added
+- Zenodo metadata file `.zenodo.json` for archived releases ([#25](https://github.com/AG-Walz/immunotype/pull/25))
+
 ### Changed
 - Changed the code license from MIT to AGPL-3.0-or-later, following the [Open Science Policy of the University of Tübingen](https://uni-tuebingen.de/universitaet/profil/werte-und-visionen/open-science-an-der-universitaet-tuebingen/open-science-policy/) ([#23](https://github.com/AG-Walz/immunotype/pull/23))
 - Licensed data files and model weights under CC BY 4.0 (`LICENSE-DATA`) ([#23](https://github.com/AG-Walz/immunotype/pull/23))
