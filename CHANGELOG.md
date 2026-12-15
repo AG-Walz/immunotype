@@ -5,6 +5,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Zenodo DOI badge in README ([#26](https://github.com/AG-Walz/immunotype/pull/26))
+
 ## [1.0.6]
 
 ### Added
