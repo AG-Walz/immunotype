@@ -1,6 +1,6 @@
 {
   "title": "immunotype: deep learning enables direct HLA typing from immunopeptidomics data",
-  "description": "Command-line tool and ensemble model for direct HLA class I typing from immunopeptidomics mass spectrometry data.",
+  "description": "Command-line tool and ensemble model for direct HLA class I typing from immunopeptidomics mass spectrometry data. The code uses the AGPL-3.0-or-later license. The data files and model weights use the CC BY 4.0 license.",
   "upload_type": "software",
   "license": "AGPL-3.0-or-later",
   "creators": [
